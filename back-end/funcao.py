@@ -6,8 +6,8 @@ def criar_tabela():
         try:
             cursor.execute(""" 
                     CREATE TABLE IF NOT EXISTS filmes (
-                    id SERIAL PRYMARY KEY,
-                    titulo TEXT NOT NULL       
+                    id SERIAL PRIMARY KEY,
+                    titulo TEXT NOT NULL,      
                     genero TEXT NOT NULL,
                     ano INTEGER NOT NULL,
                     avaliacao REAL
