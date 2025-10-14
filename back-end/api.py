@@ -15,11 +15,11 @@ app = FastAPI(title="Gerenciador de fimes")
 
 @app.get("/")
 def home():
-    return{"mensagem": "Quero café prof"}
+    return{"mensagem": "Bem-vindo ao gerenciador de filmes"}
 
 @app.post("/filmes")
-def criar_filmes(titulo:str, genero: str, ano: int, avaliaco: float):
-    funcao.inserir_filme(titulo, genero, ano, avaliaco)
+def criar_filmes(titulo:str, genero: str, ano: int, avaliacao: float):
+    funcao.inserir_filme(titulo, genero, ano, avaliacao)
     return{"mensagem": "Filme adicionado com sucesso!"}
 
 @app.get("/filmes")
@@ -33,4 +33,4 @@ def exibir_filmes():
                        "ano": linha[3],
                        "avaliação": linha[4]
                        })
-        return{"filmes": lista}
+    return{"filmes": lista}
